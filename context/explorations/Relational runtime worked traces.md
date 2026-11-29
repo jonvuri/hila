@@ -2,10 +2,13 @@
 title: Relational runtime worked traces
 kind: working-artifact
 state: proposed
-updated: 2026-10-15
+updated: 2026-11-28
 ---
 
 # Relational runtime worked traces
+
+> Prior-pass checkpoint. Active exploration is now the [Outline–Schema Replay](outline-schema-replay/README.md).
+> “Agreed” below describes the previous pass; the replay reexamines these outcomes rather than inheriting them.
 
 First conceptual pass under the [exploration brief](Relational%20runtime%20exploration.md).
 These are candidate behaviors and counterexamples, not accepted architecture or a schema plan.

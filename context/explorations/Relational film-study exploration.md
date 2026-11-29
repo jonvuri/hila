@@ -2,10 +2,13 @@
 title: Relational film-study exploration
 kind: working-artifact
 state: proposed
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 # Film-study project across notes, outline, and table
+
+> Prior-pass checkpoint. Active exploration is now the [Outline–Schema Replay](outline-schema-replay/README.md).
+> “Agreed” below describes the previous pass; the replay reexamines these outcomes rather than inheriting them.
 
 Item 2 of the [selected sequence](Relational%20concept%20review.md#selected-next-sequence), following
 the [outline integrity policies](Relational%20outline%20exploration.md#placement-integrity-provisional-product-policies).
@@ -166,23 +169,74 @@ Keeping a saved query editable with an error after its source/column is deleted,
 query without deleting result records, were assistant proposals consistent with stable-view identity.
 Their detailed lifecycle/appearance contract is not fully resolved here.
 
-### Full inline rendering remains open
+### Inline matrix interaction boundary
 
 Bounded preview plus focus was a user leaning and assistant recommendation, not a final restriction.
-The user reopened full inline spread with matrix affordances. It can preserve surrounding project
-context and avoid repeated focus changes without giving every rendered member a positional edge.
+The user reopened full inline spread with matrix affordances, then agreed to treat the inline collection
+as an embedded matrix editor while independent positional appearances retain outline semantics.
+Collection affordances should make this boundary clear. This preserves surrounding project context
+without giving every rendered member a positional edge. This is an agreed exploration direction,
+not a shipped implementation or a complete gesture specification.
 
-The hard boundary is interaction: indent/outdent, reordering, dragging across the matrix boundary,
-deleting a membership-derived row versus a mirror appearance, and selection spanning ordinary items
-and collection results. Preview/focus makes that boundary easier to signal; a clearly bounded inline
-collection may signal it differently. Neither choice requires fetching or mounting the whole collection.
+Editing Arrival through Films or its Cinematography appearance edits the same record. Deleting a row
+through the embedded matrix editor uses matrix-row deletion semantics; deleting an independent
+appearance uses the outline's appearance/final-appearance rules. Matrix accessibility is a discovery
+route without requiring an additional positional edge.
+
+**User clarification:** matrix membership counts as an appearance for the Films example. Removing
+Arrival's last independent topic appearance therefore preserves Arrival in Films and its shared
+children. The earlier assistant framing treated that topic appearance as necessarily the final
+appearance and overlooked the matrix route. Direct matrix-row deletion still deletes the record;
+matrix deletion still deletes its members. Appearance removal and explicit record deletion are
+different operations.
+
+The recovered earlier agreement explicitly described discovery; this clarification supplies its
+consequence for the appearance-removal gesture. It does not replace feature-specific ownership rules,
+such as deleting an inline-created task after its last owning atom is removed.
+
+One scope question remains: if every ordinary note's backing matrix always counts as an appearance,
+deleting an otherwise unique ordinary bullet would preserve its record and subtree in that matrix.
+Test this against the earlier ordinary final-appearance subtree-delete behavior before generalizing
+the Films result to every storage matrix. Also distinguish an existing membership from whether its
+matrix is currently reachable; collapsed, filtered, or unloaded rows must not change gesture semantics.
+
+The user identifies Tine as a strong semantic reference. The [comparison](Tine%20comparison.md) finds
+that its child-backed sheets do not supply Hila's independent matrix-membership appearance. This
+helps isolate the choice rather than resolve it automatically. A special ordinary-storage versus
+retaining-collection distinction was proposed, but has not been accepted.
+
+Still work through ordinary backing-matrix scope, cross-boundary indent/outdent and dragging,
+reordering, and selection spanning ordinary items and collection results. Full inline rendering does
+not require fetching or mounting the whole collection.
+
+### Empty-row escape from an inline matrix
+
+**Agreed:** extend the existing state-based boundary escape to the embedded matrix editor. Enter on a
+focused, full-default/empty film at the lower boundary removes that unused member row and creates and
+focuses an ordinary note immediately below the Films matrix appearance, at the matrix's outline level.
+The corresponding upper-boundary escape places the ordinary note immediately above Films.
+
+```text
+Film study                         Film study
+├─ Films                           ├─ Films
+│  ├─ Arrival             Enter →  │  └─ Arrival
+│  └─ [empty film, focused]         ├─ [ordinary note, focused]
+└─ Other notes                     └─ Other notes
+```
+
+The destination is relative to the matrix appearance holding focus. Other appearances of Films reflect
+the removed member row but gain no new ordinary note. This preserves the natural transition from entering
+films to ordinary outlining without putting an ordinary note into Films. Existing safeguards still
+apply: title-editor only, full starting/default state rather than empty title alone, and no dependency
+on how focus arrived. The upper-edge path remains Enter, Up, Enter when starting from a populated title.
+This settles the product gesture, not the implementation of identity or membership conversion.
 
 ## Next trace and remaining work
 
-Next, follow one film in a fully inline Films collection through editing, deletion and movement,
-while it also has an independent topic appearance. Distinguish membership, placement and visible
-results before choosing structural gestures. This is the continuation point, not authorization to
-implement or a new acceptance of all inline gestures.
+Next, test membership-as-appearance against ordinary-note subtree deletion, then cross-boundary
+movement. The Films appearance-removal behavior, embedded-editor boundary and empty-film Enter escape
+are agreed. Keep membership,
+placement, discovery and lifecycle distinct. This is not authorization to implement all inline gestures.
 
 Then close remaining named-view behavior and discovery scope as needed. Item 3 will test concrete
 child/ancestor/reachability/subtree/search/focus/scroll queries and large shallow/deep/mirrored fixtures

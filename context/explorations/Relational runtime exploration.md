@@ -2,10 +2,13 @@
 title: Relational runtime exploration
 kind: working-artifact
 state: proposed
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 # Relational runtime exploration
+
+> Prior-pass checkpoint. Active exploration is now the [Outline–Schema Replay](outline-schema-replay/README.md).
+> “Agreed” below describes the previous pass; the replay reexamines these outcomes rather than inheriting them.
 
 ## Goal and freedom to explore
 
@@ -137,6 +140,8 @@ creative about representation and boundaries.
 
 ## References as needed
 
+- [Tine comparison](Tine%20comparison.md): current exploration choices against the user's strong
+  semantic reference, with documented matches, source-checked divergences and explicit unknowns.
 - [Revamp proposal](Revamp%20architecture%20proposal.md): motivating experiences and the current
   architectural candidate.
 - [Plugin semantics and storage](Revamp%20plugin%20semantics%20and%20storage.md): task, SRS, and

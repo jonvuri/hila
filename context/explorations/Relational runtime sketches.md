@@ -2,10 +2,13 @@
 title: Relational runtime sketches
 kind: working-artifact
 state: proposed
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 # Relational runtime sketches
+
+> Prior-pass checkpoint. Active exploration is now the [Outline–Schema Replay](outline-schema-replay/README.md).
+> “Agreed” below describes the previous pass; the replay reexamines these outcomes rather than inheriting them.
 
 Continuation of the [brief](Relational%20runtime%20exploration.md) and
 [task/SRS worked traces](Relational%20runtime%20worked%20traces.md). Two independent subagent

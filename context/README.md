@@ -3,32 +3,31 @@
 Start with [NOW.md](NOW.md). It names the current plan, boundary, and minimum reading. Use this
 index when a task needs wider product or architecture context.
 
-The active work is the [relational runtime exploration](explorations/Relational%20runtime%20exploration.md).
-Its compact brief governs; prior architecture remains open to reconsideration.
+The active exploration is the [Outline–Schema Replay](explorations/outline-schema-replay/README.md).
+It tests whether fluid schema creation inside the outline simplifies Hila, starting from accessible
+SQLite and treating Tine and Workflowy as co-equal primary references. Earlier product outcomes are
+open for replay; canonical architecture and implementation have not changed.
 
-[Recovery index](archive/recovery/2026-11-17/README.md) preserves the later conversation's
-[decision inventory](archive/recovery/2026-11-17/decision-log.md) and
-[richer inputs, scenarios, and rationale](archive/recovery/2026-11-17/decision-context.md).
-The [coverage audit](archive/recovery/2026-11-17/coverage-audit.md) and source addendum preserve
-fidelity limits. The working exploration documents below now incorporate the recovered outcomes;
-canonical architecture has not been revised.
+- [Decision ledger](explorations/outline-schema-replay/Decision-ledger.md): chronological coverage of
+  every recovered product decision, later matrix agreements, and open questions.
+- [Trace plan](explorations/outline-schema-replay/Traces.md): proposed working order, beginning with
+  creating structure around ordinary notes and creating typed records elsewhere.
+- [History and evidence](explorations/outline-schema-replay/History.md): reset mandate, prior-pass
+  sources, exact pre-replay checkpoint, and future decision entries.
 
-- [Task/SRS worked traces](explorations/Relational%20runtime%20worked%20traces.md) record the five initial
-  investigations and agreed starting policies.
-- [Runtime sketches](explorations/Relational%20runtime%20sketches.md) compare feature functions with a
-  shared feature lifecycle runtime and record the two-device deletion/edit/restoration trace.
-- [Outline exploration](explorations/Relational%20outline%20exploration.md) records interchangeable
-  presentations, mirrors, split/merge identity, placement versus lifetime, current-reachability Unplaced,
-  and provisional whole-move rejection policies for placement cycles.
-- [Film-study exploration](explorations/Relational%20film-study%20exploration.md) records role bindings,
-  mixed layout, title gestures, and matrix/view discovery/deletion direction. Full inline member-row
-  gestures are the next product trace.
-- [Concept review](explorations/Relational%20concept%20review.md) separates historical use cases from
-  unproven mechanisms. The user subsequently selected placement integrity, the film-study project,
-  then query/rendering feasibility; its selected sequence routes to current progress and open questions.
+The previous relational exploration remains evidence: [runtime brief](explorations/Relational%20runtime%20exploration.md),
+[task/SRS traces](explorations/Relational%20runtime%20worked%20traces.md),
+[runtime sketches](explorations/Relational%20runtime%20sketches.md),
+[outline](explorations/Relational%20outline%20exploration.md),
+[film study](explorations/Relational%20film-study%20exploration.md), and
+[concept review](explorations/Relational%20concept%20review.md). Their prior agreements are not inherited
+constraints. The [Tine comparison](explorations/Tine%20comparison.md) preserves documented and
+source-inspected reference behavior; it does not itself settle the replay.
 
-The [older revamp guide](explorations/Revamp%20exploration%20guide.md) remains prior proposal/history.
-Proposals stay in the exploration folder until architecture revision is explicitly undertaken.
+The [recovery index](archive/recovery/2026-11-17/README.md) preserves source evidence, the decision
+inventory, richer rationale, and fidelity limits. The [older revamp guide](explorations/Revamp%20exploration%20guide.md)
+remains historical proposal material. Provisional work stays in the exploration folder until an
+architecture revision is explicitly undertaken.
 
 ## Reading routes
 

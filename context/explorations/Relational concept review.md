@@ -2,10 +2,13 @@
 title: Relational concept review and next candidates
 kind: working-artifact
 state: proposed
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 # Relational concept review and next candidates
+
+> Prior-pass checkpoint. Active exploration is now the [Outline–Schema Replay](outline-schema-replay/README.md).
+> “Agreed” below describes the previous pass; the replay reexamines these outcomes rather than inheriting them.
 
 Review at the checkpoint after [runtime sketches](Relational%20runtime%20sketches.md) and
 [outline traces](Relational%20outline%20exploration.md). Separate a concrete user need from the older

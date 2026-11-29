@@ -2,10 +2,13 @@
 title: Relational outline exploration
 kind: working-artifact
 state: proposed
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 # Relational outline exploration
+
+> Prior-pass checkpoint. Active exploration is now the [Outline–Schema Replay](outline-schema-replay/README.md).
+> “Agreed” below describes the previous pass; the replay reexamines these outcomes rather than inheriting them.
 
 Continuation of the [runtime brief](Relational%20runtime%20exploration.md) and
 [runtime sketches](Relational%20runtime%20sketches.md). This document records conversational product
@@ -56,6 +59,11 @@ It disappears beneath the other Kitchen appearances. The user tested this behavi
 Removing one mirror placement preserves the others. Removing the second-to-last makes the remaining
 appearance behave as an ordinary record. Deleting that final appearance invokes ordinary record and
 subtree deletion. These are outline gesture rules, not automatic positional ownership.
+
+The later [inline matrix trace](Relational%20film-study%20exploration.md#inline-matrix-interaction-boundary)
+counts Films membership as an appearance: removing a film's last topic placement preserves the member
+record and its shared children. Whether ordinary notes' backing matrices also always count needs to
+be reconciled with the final-appearance subtree-delete rule above.
 
 A subtree deletion encountering a mirrored child removes that appearance without recursively deleting
 its shared target children, just as deleting the mirror directly would. The operation must account
