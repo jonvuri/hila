@@ -2,7 +2,7 @@
 title: Current state
 kind: status
 state: active
-updated: 2026-11-28
+updated: 2026-12-24
 ---
 
 # Now
@@ -13,26 +13,19 @@ database over accessible SQLite; use Tine and Workflowy as co-equal primary work
 references, then Obsidian, Logseq, Tana, and others. Test whether fluid schemas inside the outline
 reduce special table-appearance rules and total complexity.
 
-## Read next
+## Active trace
 
-1. [Charter](explorations/outline-schema-replay/README.md): hypothesis, reset scope, evaluation method.
-2. [Decision ledger](explorations/outline-schema-replay/Decision-ledger.md): all prior decisions and
-   later agreements reexamined; starting assessments, not new approvals.
-3. [Trace plan](explorations/outline-schema-replay/Traces.md): proposed sequence and concrete examples.
+The user brought [T07](explorations/outline-schema-replay/Traces.md#t07--tasks-inside-writing)
+forward. Read the [inline record and schema picker decisions](explorations/outline-schema-replay/History.md#new-decision-entries).
+The [initial review](explorations/outline-schema-replay/Inline-task-review.md) preserves the earlier
+ownership and recovery tradeoffs.
 
-## Next action and boundary
+At the start of a title, `#` targets the bullet. After title content, even at the end, it defaults
+to inline creation. Tab, another `#`, or the visible picker controls switch the target.
+Inline references leave the target's lifetime independent of their removal.
 
-Begin T01: write Arrival and Stalker as ordinary items, add film fields/schema in place, create a film
-elsewhere without an adjacent exemplar, and query all films. Determine what makes a record structured
-independently of placement or presentation. Do not assume table-per-schema, a privileged notes matrix,
-query membership as an appearance, or the previous embedded-editor boundary.
+## Next action
 
-All prior outcomes, including task atoms/ownership, recovery, SRS, runtime B, mirrors, and title
-editing, are open for replay. Preserve their scenarios and make any lost capability explicit. No
-product trace has been settled in this pass. No implementation, benchmark, migration, or canonical
-architecture revision has been performed; keep canonical Concepts and Decisions unchanged.
-
-[History](explorations/outline-schema-replay/History.md) routes prior evidence and records an exact
-pre-replay patch against `89d46a3`, including six previously uncommitted documents. The recovery
-packages through that commit were pushed earlier. This checkpoint and replay documentation still
-require their own commit/push under applicable user instruction; staging is not an independent backup.
+Trace confirmation and cancellation with selected prose, including switching to the whole bullet.
+Decide how to keep prose readable when the referenced record itself is deleted. T01 remains pending.
+The replay is exploratory. No implementation or canonical architecture change has been made.

@@ -2,13 +2,12 @@
 title: Outline–Schema Replay trace plan
 kind: working-artifact
 state: proposed
-updated: 2026-11-28
+updated: 2026-12-24
 ---
 
 # Trace plan
 
-All traces are pending. The following is a proposed dependency order, not twelve decisions to make
-at once. [The ledger](Decision-ledger.md) retains original chronological coverage. Close each trace
+T07 is active. The user brought it forward ahead of T01. The numbering preserves the proposed order. [The ledger](Decision-ledger.md) retains original chronological coverage. Close each trace
 with a small behavior statement, unresolved edges, and comparison to the old answer.
 
 ## T01 — Add structure where the user is already writing
@@ -101,6 +100,18 @@ Revisit cycle prohibition, whole-move rejection, wall-clock preference, ties, no
 and current-reachability discovery. A useful SQL subtree API must terminate predictably.
 
 ## T07 — Tasks inside writing
+
+The [initial review](Inline-task-review.md) separates capture from ownership. The
+[record direction](History.md#osr-d01--explicit-inline-records) and
+[picker decision](History.md#osr-d02--where-the-schema-dot-goes) guide the current trace.
+
+Try `#film` at an empty bullet, then `#film` after “I watched ”. The first changes the bullet's
+schema. The second starts an inline Film. After “Arrival”, use `##film` to type the whole bullet
+as a Film. Try Tab instead of the second hash, switch back, and cancel. Check the same paths with
+the mouse. Then select “send her my notes” and try switching to the whole bullet before confirming.
+What happens to the selection, the surrounding words, and the caret on each path?
+
+The original comparison follows for reference.
 
 Write “Call the electrician about the kitchen lights; order replacement hinges for the cupboard.”
 Capture two independent tasks, collect them in a queue, complete one, and navigate back. Compare

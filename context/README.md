@@ -10,8 +10,8 @@ open for replay; canonical architecture and implementation have not changed.
 
 - [Decision ledger](explorations/outline-schema-replay/Decision-ledger.md): chronological coverage of
   every recovered product decision, later matrix agreements, and open questions.
-- [Trace plan](explorations/outline-schema-replay/Traces.md): proposed working order, beginning with
-  creating structure around ordinary notes and creating typed records elsewhere.
+- [Trace plan](explorations/outline-schema-replay/Traces.md) covers the proposed sequence. T07 is
+  active, with [inline creation and picker decisions](explorations/outline-schema-replay/History.md#new-decision-entries).
 - [History and evidence](explorations/outline-schema-replay/History.md): reset mandate, prior-pass
   sources, exact pre-replay checkpoint, and future decision entries.
 

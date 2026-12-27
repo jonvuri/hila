@@ -2,7 +2,7 @@
 title: Outline–Schema Replay
 kind: working-artifact
 state: proposed
-updated: 2026-11-28
+updated: 2026-12-24
 ---
 
 # Outline–Schema Replay
@@ -77,8 +77,8 @@ Work through one small trace at a time:
 5. Record the result in [History](History.md) with a new `OSR-Dnn` identifier, status, rationale, trace,
    and prior decision IDs. Link it from the ledger; never overwrite the recovered decision log.
 
-Use **accepted**, **provisional**, **open**, and **rejected** deliberately. The charter and reset are
-established; no replayed product behavior has yet been accepted. Source inspection, user testing,
+Use **accepted**, **provisional**, **open**, and **rejected** deliberately. See [History](History.md) for the
+current inline record and picker decisions. Source inspection, user testing,
 inference, and proposed behavior must remain distinguishable.
 
 ## Proposed sequence
@@ -94,4 +94,5 @@ inference, and proposed behavior must remain distinguishable.
    machinery the replayed behaviors actually require.
 
 The ledger remains in original chronology so nothing disappears when execution order changes.
-Begin with [T01: add structure where the user is already writing](Traces.md#t01--add-structure-where-the-user-is-already-writing).
+The user brought T07 forward. See the [picker decision](History.md#osr-d02--where-the-schema-dot-goes)
+and the [active trace](Traces.md#t07--tasks-inside-writing).

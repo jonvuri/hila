@@ -2,14 +2,16 @@
 title: Outline–Schema Replay decision ledger
 kind: working-artifact
 state: proposed
-updated: 2026-11-28
+updated: 2026-12-24
 ---
 
 # Decision ledger
 
 This is a first-pass reexamination, not a list of new decisions. Every prior product outcome is
 **open for replay**. Some look likely to survive; none is binding merely because it was agreed before.
-Execution follows the [trace plan](Traces.md), rather than this historical ordering.
+The [trace plan](Traces.md) tracks execution. The original questions below remain for comparison.
+See [OSR-D01](History.md#osr-d01--explicit-inline-records) for the revised direction on D04–D10
+and D13–D14 and [OSR-D02](History.md#osr-d02--where-the-schema-dot-goes) for the picker gesture.
 
 `D01`–`D62` and `O01`–`O06` refer to the preserved [recovery log](../../archive/recovery/2026-11-17/decision-log.md).
 Its [context companion](../../archive/recovery/2026-11-17/decision-context.md) retains scenarios and
